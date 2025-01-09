@@ -26,7 +26,7 @@ Avant de lancer l'application, vous devez avoir **Docker** et **Docker Compose**
 1. **Clonez le repository :**
 
    ```bash
-   git clone https://votre-repository.git
+   git clone https://gitlab.com/fun97310/dockerfullstackapp.git
    cd votre-repository
 
 2. **Construisez et lancez les services avec Docker Compose :**
