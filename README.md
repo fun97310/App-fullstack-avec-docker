@@ -1,93 +1,68 @@
-# DockerFullStackApp
-
-
-
-## Getting started
-
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
-
-## Add your files
-
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
-
-```
-cd existing_repo
-git remote add origin https://gitlab.com/fun97310/dockerfullstackapp.git
-git branch -M main
-git push -uf origin main
-```
-
-## Integrate with your tools
-
-- [ ] [Set up project integrations](https://gitlab.com/fun97310/dockerfullstackapp/-/settings/integrations)
-
-## Collaborate with your team
-
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
-
-## Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
+# Application Full Stack Dockerisée
 
 ## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+Cette application est une application **Full Stack** utilisant **Spring Boot** pour le backend et **Next.js** pour le frontend. Elle permet de gérer une liste de produits dans une base de données **PostgreSQL**. L'application permet d'ajouter, consulter et manipuler des produits.
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- Le **backend** (Spring Boot) expose une API RESTful pour la gestion des produits.
+- Le **frontend** (Next.js) permet d'interagir avec l'utilisateur pour afficher et ajouter des produits.
+- Le **backend** et le **frontend** sont tous deux containerisés à l'aide de **Docker**.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+## Fonctionnalités
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+- Affichage des produits existants.
+- Ajout de nouveaux produits via un formulaire.
+- Interaction avec une base de données PostgreSQL pour stocker les informations sur les produits.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## Prérequis
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+Avant de lancer l'application, vous devez avoir **Docker** et **Docker Compose** installés sur votre machine.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+- [Télécharger Docker](https://www.docker.com/products/docker-desktop)
+- [Télécharger Docker Compose](https://docs.docker.com/compose/install/)
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+## Lancer l'application
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+1. **Clonez le repository :**
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+   ```bash
+   git clone https://votre-repository.git
+   cd votre-repository
 
-## License
-For open source projects, say how it is licensed.
+2. **Construisez et lancez les services avec Docker Compose :**
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+Dans le dossier racine du projet, exécutez la commande suivante pour construire les images Docker et démarrer les services backend, frontend et base de données :
+
+bash
+Copier le code
+docker-compose up --build
+
+3. **Accédez à l'application :**
+
+Le frontend sera accessible à l'adresse suivante : http://localhost:3000
+Le backend sera accessible à l'adresse suivante : http://localhost:8081
+
+Le backend expose une API REST pour gérer les produits, et le frontend vous permet de les afficher et d'ajouter de nouveaux produits via un formulaire.
+
+## Structure du projet
+
+**backend/** : Contient le code source du backend (Spring Boot).
+**frontend/** : Contient le code source du frontend (Next.js).
+**docker-compose.yml** : Fichier de configuration Docker Compose qui orchestre les services backend, frontend et PostgreSQL.
+
+## Configurations
+
+Base de données PostgreSQL : La base de données est accessible à partir du service postgres dans le Docker Compose. Par **défaut, les identifiants sont** :
+
+Utilisateur : myuser
+Mot de passe : mypassword
+Nom de la base de données : mydatabase
+CORS : La configuration CORS est définie dans le backend pour autoriser les requêtes provenant du frontend (sur le port 3000).
+
+## Développement
+Pour développer sur l'application, vous pouvez modifier directement les fichiers source dans les répertoires frontend/ et backend/. Après chaque modification, il vous suffit de redémarrer les services Docker :
+
+
+docker-compose down
+docker-compose up --build
+
